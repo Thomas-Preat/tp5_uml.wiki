@@ -3,3 +3,4 @@
 
 ## Classe Email
 [tp5_email_uml_thomas_preat.pdf](https://github.com/user-attachments/files/18167243/tp5_email_uml_thomas_preat.pdf)
+![image](https://github.com/user-attachments/assets/746ba47a-425f-4f72-aa96-2aa0984a385e)
