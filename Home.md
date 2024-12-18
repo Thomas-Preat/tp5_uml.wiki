@@ -7,7 +7,7 @@
 ![corrected_mail](https://github.com/user-attachments/assets/3efbe293-c20f-41e4-9852-bea106de1b0b)
 
 
-Les relations entre Email et les classes Titre et Texte sont des compositions car leur cycle de vie est lié à celui de l'Email, si l'on supprime l'email, le titre et le texte de cet email disparaissent avec ce qui n'est pas le cas du reste.<\br>
+Les relations entre Email et les classes Titre et Texte sont des compositions car leur cycle de vie est lié à celui de l'Email, si l'on supprime l'email, le titre et le texte de cet email disparaissent avec ce qui n'est pas le cas du reste.</br>
 Soit le titre et le texte existent, soit ils n'existent pas, il ne peut pas y en avoir plusieurs.
 
 Les adresses mail sont utilisées en tant qu'associations vu que l'email utilise simplement des données venant de la classe mais ne possède pas l'objet. Leur cycle de vie n'est pas non plus lié.<\br>
