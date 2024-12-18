@@ -13,7 +13,7 @@ Soit le titre et le texte existent, soit ils n'existent pas, il ne peut pas y en
 Les adresses mail sont utilisées en tant qu'associations vu que l'email utilise simplement des données venant de la classe mais ne possède pas l'objet. Leur cycle de vie n'est pas non plus lié.<br>
 Une adresse peut être utilisée comme source ou comme destinataire dans plusieurs mail et plusieurs destinaires peuvent être sélectionnés  alors qu'une seule peut servir de source.
 
-Les pièces jointes sont reliées par une agrégation car elles peuvent exister de manière indépendante d'un email comme un fichier sur un disque qui purrait être attaché à différents emails.<\br>
+Les pièces jointes sont reliées par une agrégation car elles peuvent exister de manière indépendante d'un email comme un fichier sur un disque qui purrait être attaché à différents emails.<br>
 Il y a une relation Tout/Partie dans le sens où les pièces jointes appartient à l'email sans que leur cycle de vie y soit entièrement lié.<br>
 Il peut également n'y avoir aucune, ou plusieurs pièces jointes
 
