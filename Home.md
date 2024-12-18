@@ -4,7 +4,8 @@
 
 
 ## Classe Email
-![new_uml_mail](https://github.com/user-attachments/assets/87d7bdf5-0cc9-4422-87fc-52d1f62c4fbe)
+![corrected_mail](https://github.com/user-attachments/assets/3efbe293-c20f-41e4-9852-bea106de1b0b)
+
 
 Les relations entre Email et les classes Titre et Texte sont des compositions car leur cycle de vie est lié à celui de l'Email, si l'on supprime l'email, le titre et le texte de cet email disparaissent avec ce qui n'est pas le cas du reste.<\br>
 Soit le titre et le texte existent, soit ils n'existent pas, il ne peut pas y en avoir plusieurs.
@@ -31,6 +32,14 @@ Un habitat n'est pas détruit si l'animal disparait et plusieurs animaux peuvent
 Les classes Carnivore et Herbivore héritent de la classe Animal car pour être un carnivore ou un herbivore il faut d'abord être un animal et ensuite spécifier son régime, ils partagent les caractéristiques communes de la classe Animal (nom, reproduction,etc) mais ajoutent des attributs spécifiques par rapport à leur régime.<\br>
 
 ## Classe Groupe (Classe/Prof/Eleve)
-[tp5_classe_uml_thomas_preat.pdf](https://github.com/user-attachments/files/18168269/tp5_classe_uml_thomas_preat.pdf)
-![image](https://github.com/user-attachments/assets/ef5efaa2-3d0d-4ba8-8dfc-22d378d0e32d)
+![corrected_class](https://github.com/user-attachments/assets/b3cc7d45-9dbe-4f1d-89db-582f1a9b6586)
 
+
+Le lien d'héritage entre Personne, Eleve et Prof signifie que Eleve et Prof sont des spécialisations de la classe Personne. Un élève ou un professeur est avant tout une personne, ils partagent des caractéristiques communes (nom, prenom, etat_civil).<\br>
+Cela permet d'éviter le doublage du code pour les classes qui héritent de la classe mère.<\br>
+On leur ajoute ensuite leurs attributs propres : 'niveau' pour un élève et 'matiere' pour un professeur.
+
+Les liens entre la classe Groupe et les classes Prof et Eleve sont des agrégations car il y a une relation Tout/Partie entre eux, un groupe utilise un professeur, mais le professeur ne va pas cesser d'exister si le groupe est supprimé.<\br>
+Pour les élèves l'explication est pareille, un groupe va être composé d'élèves mais les élèves ne se volatilisent pas si leur groupe n'existe plus.</br>
+Il ne peut y avoir qu'un seul professeur dans un groupe (compliqué de donner cours sinon) Un même prof peut aussi donner cours à plusieurs groupes<\br>
+Les élèves, en revanche, ne peuvent être assignés qu'à un seul groupe, et un groupe doit avoir au moins 1 élève et un maximum de 30
