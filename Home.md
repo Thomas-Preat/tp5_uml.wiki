@@ -22,7 +22,13 @@ tp5_animal_uml_thomas_preat.pdf)
 ![image](https://github.com/user-attachments/assets/2f54b9d5-1a67-4232-9e7d-0bd6b73df910)
 
 
-Tete, Corps et Pattes sont associés par composition à l'animal car ils ne peuvent pas exister indépendamment de l'animal, si l'animal est détruit, sa tête est également détruite etc...(Peut être pas dans certains cas, mais on en conviendra que ça serait un peu morbide)
+Tete, Corps et Pattes sont associés par composition à l'animal car ils ne peuvent pas exister indépendamment de l'animal, si il est détruit, sa tête est également détruite etc...(Peut être pas dans certains cas, mais on en conviendra que ça serait un peu morbide)<\br>
+Il faut que l'animal possède une tête et un corps, mais certains animaux comme les serpents peuvent ne pas avoir de pattes, ou en avoir jusqu'à 1000 comme le scolopendre (il pourrait exister des exceptions mais dans ce cas ci j'ai préféré généraliser).
+
+La relation entre Habitat et Animal est une aggrégation car un habitat peut exister indépendamment de l'animal qui lui "occupe" simplement cet habitat, il en fait partie sans être un morceaux constituant.<\br>
+Un habitat n'est pas détruit si l'animal disparait et plusieurs animaux peuvent habiter le même lieu.
+
+Les classes Carnivore et Herbivore héritent de la classe Animal car pour être un carnivore ou un herbivore il faut d'abord être un animal et ensuite spécifier son régime, ils partagent les caractéristiques communes de la classe Animal (nom, reproduction,etc) mais ajoutent des attributs spécifiques par rapport à leur régime.<\br>
 
 ## Classe Groupe (Classe/Prof/Eleve)
 [tp5_classe_uml_thomas_preat.pdf](https://github.com/user-attachments/files/18168269/tp5_classe_uml_thomas_preat.pdf)
