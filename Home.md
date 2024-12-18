@@ -1,5 +1,7 @@
 # Images des differents diagrammes :
 
+[Lien vers la video](https://youtu.be/6Upnsdn6FTw)
+
 
 ## Classe Email
 [tp5_email_uml_thomas_preat.pdf](https://github.com/user-attachments/files/18167243/tp5_email_uml_thomas_preat.pdf)
