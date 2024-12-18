@@ -11,7 +11,7 @@ Les relations entre Email et les classes Titre et Texte sont des compositions ca
 Soit le titre et le texte existent, soit ils n'existent pas, il ne peut pas y en avoir plusieurs.
 
 Les adresses mail sont utilisées en tant qu'associations vu que l'email utilise simplement des données venant de la classe mais ne possède pas l'objet. Leur cycle de vie n'est pas non plus lié.<\br>
-Une adresse peut être utilisée comme source ou comme destinataire dans plusieurs mail et plusieurs destinaires peuvent être sélectionnés  alors qu'une seule peut servir de source
+Une adresse peut être utilisée comme source ou comme destinataire dans plusieurs mail et plusieurs destinaires peuvent être sélectionnés  alors qu'une seule peut servir de source.
 
 Les pièces jointes sont reliées par une agrégation car elles peuvent exister de manière indépendante d'un email comme un fichier sur un disque qui purrait être attaché à différents emails.<\br>
 Il y a une relation Tout/Partie dans le sens où les pièces jointes appartient à l'email sans que leur cycle de vie y soit entièrement lié.<\br>
@@ -42,4 +42,7 @@ On leur ajoute ensuite leurs attributs propres : 'niveau' pour un élève et 'ma
 Les liens entre la classe Groupe et les classes Prof et Eleve sont des agrégations car il y a une relation Tout/Partie entre eux, un groupe utilise un professeur, mais le professeur ne va pas cesser d'exister si le groupe est supprimé.<\br>
 Pour les élèves l'explication est pareille, un groupe va être composé d'élèves mais les élèves ne se volatilisent pas si leur groupe n'existe plus.</br>
 Il ne peut y avoir qu'un seul professeur dans un groupe (compliqué de donner cours sinon) Un même prof peut aussi donner cours à plusieurs groupes<\br>
-Les élèves, en revanche, ne peuvent être assignés qu'à un seul groupe, et un groupe doit avoir au moins 1 élève et un maximum de 30
+Les élèves, en revanche, ne peuvent être assignés qu'à un seul groupe, et un groupe doit avoir au moins 1 élève et un maximum de 30.
+
+Le lien d'assoctiation entre la classe Personne et la classe Adresse a été choisit car Personne utilise simplement des données venant de Adresse mais ne possède pas l'objet. Leur cycle de vie n'est pas non plus lié.<\br>
+Pour les cardinalités, une personne ne peut avoir qu'une seule adresse, mais plusieurs personnes peuvent habiter au même endroit et avoir la même adresse.
